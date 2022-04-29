@@ -1,7 +1,7 @@
 This chapter narrates the decisions I have made concerning the design of the application.
 
 ## Why is the project in English?
-Everyone should understand basic English, and I have done the entire project in English for convenience and to follow conventions.
+Everyone should be able to understand this project, so I have done the entire project in English for convenience and to follow conventions.
 
 ## Why a Postgres database?
 I have used Oracle and MySQL and I wanted to try a new database. I really liked it!
