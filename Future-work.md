@@ -1,4 +1,4 @@
-These are the features I would have done if I've had more time to work on this challenge.
+As also stated in the Issues tracker of GitHub, these are the features I would have done if I've had more time to work on this challenge.
 
 ## Part 2 of the challenge
 Although I have never done anything like that, I would have researched, of course, as I did in order to develop some features for this project.
