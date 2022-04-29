@@ -1,4 +1,4 @@
-## This chapter narrates the decisions I have made concerning the design of the application.
+This chapter narrates the decisions I have made concerning the design of the application.
 
 
 ### Why a Postgres database?
