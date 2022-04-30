@@ -3,14 +3,11 @@ This API has 4 endpoints:
 ## getPackageData
 Description: gets the tracking information for a given package
 
-Type: GET
-
-Parameters: 
+1. Type: GET
+2. Parameters: 
 - idPackage -> the id of the package you want to know its tracking
-
-Output: the tracking information of the idPackage
-
-Accesible by: /tracking
+3. Output: the tracking information of the idPackage
+4. Accesible by: /tracking
 
 ## postPackageData
 Description: updates the tracking information of a given package
