@@ -11,7 +11,7 @@ This API has 4 endpoints:
 ## postPackageData
 1. **Description**: updates the tracking information of a given package
 2. **Type**: POST
-3. **Parameters **(in body):
+3. **Parameters** (in body):
 - idPackage -> the id of the package to save the tracking
 - idVehicle -> the id of the vehicle that carries the package
 - location -> the city where the package is
@@ -23,7 +23,7 @@ This API has 4 endpoints:
 ## postPackage
 1. **Description**: assigns a package to a car
 2. **Type**: POST
-3. **Parameters **(in body):
+3. **Parameters** (in body):
 - idPackage -> the id of the package that wants to be registered
 - idVehicle -> the id of the vehicle that carries the package
 4. **Output**: the same data as the input
