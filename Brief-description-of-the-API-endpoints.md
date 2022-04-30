@@ -6,7 +6,7 @@ This API has 4 endpoints:
 3. **Parameters**: 
 - idPackage -> the id of the package you want to know its tracking
 4. **Output**: the tracking information of the idPackage
-5.** Accessible by**: /tracking
+5. **Accessible by**: /tracking
 
 ## postPackageData
 1. **Description**: updates the tracking information of a given package
